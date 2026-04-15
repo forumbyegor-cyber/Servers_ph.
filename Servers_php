@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "Angels RUSSIA",
+    "ip": "188.127.241.74",
+    "port": 3809,
+    "online": 0,
+    "max_online": 1000,
+    "status": 1
+  }
+]
